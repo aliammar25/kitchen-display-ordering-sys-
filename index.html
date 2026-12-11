@@ -1,0 +1,79 @@
+<!doctype html>
+<!-- Krave. Copyright (c) 2026 Ahmed Hesham. All rights reserved. Shared for DEPI internship evaluation only. -->
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Ahmed Hesham" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="theme-color"
+      media="(prefers-color-scheme: light)"
+      content="#FBFAF8"
+    />
+    <meta
+      name="theme-color"
+      media="(prefers-color-scheme: dark)"
+      content="#131313"
+    />
+    <link rel="icon" type="image/svg+xml" href="/logos/krave-favicon.svg?v=4" />
+    <link
+      rel="preload"
+      as="image"
+      media="(max-width: 767px)"
+      type="image/webp"
+      href="/images/hero-hearth-table-mobile.webp"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      media="(min-width: 768px)"
+      type="image/jpeg"
+      href="/images/hero-hearth-table.jpg"
+      fetchpriority="high"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    />
+    <title>Krave · Open-Fire Burgers, Pizza &amp; Charcoal Grill</title>
+    <meta
+      name="description"
+      content="Krave in Maadi, Cairo: open-fire smash burgers, hand-stretched pizza, and charcoal grill with instant table ordering, split checks, and live kitchen tracking."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Krave" />
+    <meta
+      property="og:title"
+      content="Krave · Open-Fire Burgers, Pizza &amp; Charcoal Grill"
+    />
+    <meta
+      property="og:description"
+      content="Order from your table, customize every plate, and split the check in seconds in Maadi, Cairo."
+    />
+    <meta property="og:image" content="/images/hero-hearth-table.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        var loc = localStorage.getItem("krave-locale");
+        if (loc === "ar") {
+          document.documentElement.lang = "ar";
+          document.documentElement.dir = "rtl";
+        }
+        if (localStorage.getItem("krave-theme") === "dark") {
+          document.documentElement.classList.add("dark");
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
